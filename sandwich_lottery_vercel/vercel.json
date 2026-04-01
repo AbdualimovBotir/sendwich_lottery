@@ -1,0 +1,6 @@
+{
+  "functions": {
+    "pages/api/bot.js":        { "maxDuration": 30 },
+    "pages/api/export-pdf.js": { "maxDuration": 30 }
+  }
+}
